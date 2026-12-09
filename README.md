@@ -9,7 +9,7 @@ Representa la vista global del sistema **Taller Tecnimar**, las entidades extern
 
 ![Diagrama Cero - Taller Tecnimar](diagrama_0.png)
 
-* **Archivo editable:** [`diagrama_0.drawio`](diagrama_0.drawio)
+
 
 ---
 
@@ -18,7 +18,7 @@ Detalla el proceso operativo desde que el cliente ingresa al taller con un equip
 
 ![Diagrama de Flujo - Rol Recepcionista](diagrama_recepcionista.png)
 
-* **Archivo editable:** [`diagrama_recepcionista.drawio`](diagrama_recepcionista.drawio)
+
 
 ---
 
@@ -27,7 +27,7 @@ Describe el flujo controlado por el **Encargado de inventario** para validar la 
 
 ![Diagrama de Flujo - Gestión de Inventario](diagrama_inventario.png)
 
-* **Archivo editable:** [`diagrama_inventario.drawio`](diagrama_inventario.drawio)
+
 
 ---
 
